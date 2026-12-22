@@ -3,7 +3,7 @@
 <br />
 
 
-- 🔭 I’m currently developing **[aurora]([https://gjinrexhaj.github.io/aurea/](https://gjinrexhaj.github.io/aurora/)), a fully-featured cellular automata simulator that runs in the browser**
+- 🔭 I’m currently developing **[aurora](https://gjinrexhaj.github.io/aurora/), a fully-featured cellular automata simulator that runs in the browser**
 
 - 🌱 I’m currently learning **React and TypeScript**
 
