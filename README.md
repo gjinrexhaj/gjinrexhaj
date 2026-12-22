@@ -3,7 +3,7 @@
 <br />
 
 
-- 🔭 I’m currently developing **[aurea](https://gjinrexhaj.github.io/aurea/), a sacred geometry construction engine**, I'm also working on **aurora, a revised version of [model-matrix](https://github.com/gjinrexhaj/model-matrix) built with WebGPU**
+- 🔭 I’m currently developing **[aurora]([https://gjinrexhaj.github.io/aurea/](https://gjinrexhaj.github.io/aurora/)), a fully-featured cellular automata simulator that runs in the browser**
 
 - 🌱 I’m currently learning **React and TypeScript**
 
